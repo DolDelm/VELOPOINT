@@ -1,0 +1,10 @@
+target/
+*.class
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example

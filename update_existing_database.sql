@@ -1,0 +1,4 @@
+-- VELOPOINT Final: схема MySQL не меняется.
+-- Для уже установленной bicycle_rental ничего выполнять не нужно.
+-- Существующие customers, bicycles, rentals и их данные сохраняются.
+-- Strategy сохраняет стоимость со скидкой в существующий столбец rentals.cost.
